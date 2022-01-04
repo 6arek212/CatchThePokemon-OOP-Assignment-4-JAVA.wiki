@@ -10,4 +10,4 @@ Lets Catch Some Pokemons
 
 ## The Game In Action 
 
-<img src="https://i.ibb.co/56FFXB4/game-running.gif"/>
+<img src="https://s10.gifyu.com/images/game_running.gif"/>
