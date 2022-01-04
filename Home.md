@@ -16,5 +16,6 @@ Lets Catch Some Pokemons
 
 <br/>
 
+![](https://github.com/6arek212/CatchThePokemon-OOP-Assignment-4-JAVA/blob/f8c735e72a7eefbbbabf6a5ebc04ecdbe551aaaf/imgs/game_inaction.gif)
 
 
