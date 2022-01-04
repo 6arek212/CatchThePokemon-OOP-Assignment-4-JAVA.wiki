@@ -8,7 +8,7 @@ Lets Catch Some Pokemons
 <br/>
 
 
-# The Game In Action 
+## The Game In Action 
 
 
 
