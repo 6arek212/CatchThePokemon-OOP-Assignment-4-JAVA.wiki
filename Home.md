@@ -9,6 +9,5 @@ Lets Catch Some Pokemons
 
 
 ## The Game In Action 
-<img src="https://ibb.co/c1LLKD3"/>
 
-![](https://ibb.co/c1LLKD3)
+<a href="https://ibb.co/c1LLKD3"><img src="https://i.ibb.co/56FFXB4/game-running.gif" alt="game-running" border="0"></a><br /><a target='_blank' href='https://nonprofitlight.com/il/chicago/roseland-community-hospital-association'>roseland community hospital</a><br />
