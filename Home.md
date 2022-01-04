@@ -9,7 +9,6 @@ Lets Catch Some Pokemons
 
 
 ## The Game In Action 
+<img src="https://ibb.co/c1LLKD3"/>
 
-
-
-
+![](https://ibb.co/c1LLKD3)
