@@ -12,12 +12,3 @@ Lets Catch Some Pokemons
 
 
 
-![](https://s10.gifyu.com/images/game_running.gif)
-
-
-
-![](https://s10.gifyu.com/images/game_running.gif)
-
-
-
-<img src="https://s10.gifyu.com/images/game_running.gif" />
