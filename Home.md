@@ -11,3 +11,6 @@ Lets Catch Some Pokemons
 ## The Game In Action 
 
 ![](https://s10.gifyu.com/images/game_running.gif)
+
+
+<img src="https://s10.gifyu.com/images/game_running.gif" />
