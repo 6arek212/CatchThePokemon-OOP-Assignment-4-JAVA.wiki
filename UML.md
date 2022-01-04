@@ -1,0 +1,1 @@
+![](https://github.com/6arek212/CatchThePokemon-OOP-Assignment-4-JAVA/blob/9f575b2cf20fe201d6a42b2b5e62fa7dc466a251/imgs/uml.png)
