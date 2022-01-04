@@ -1,4 +1,3 @@
-## Authors
 
 ### Tarik Husin
  **linkedin** -> https://www.linkedin.com/in/tarik-husin-706754184/
