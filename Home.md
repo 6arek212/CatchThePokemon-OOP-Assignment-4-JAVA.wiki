@@ -5,7 +5,6 @@ Lets Catch Some Pokemons
 
 # The Game In Action 
 
-![](imgs/game_running.gif)
 
 
 
