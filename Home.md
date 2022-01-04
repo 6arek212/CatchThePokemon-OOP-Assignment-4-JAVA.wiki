@@ -13,3 +13,8 @@ Lets Catch Some Pokemons
 ## The Game In Action 
 
 ![](https://github.com/6arek212/CatchThePokemon-OOP-Assignment-4-JAVA/blob/cc241756c5eaac49d68d1fa0837482cd37f66eb0/imgs/game_running.gif)
+
+<br/>
+
+
+
